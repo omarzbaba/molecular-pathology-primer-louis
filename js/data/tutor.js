@@ -11,7 +11,7 @@
       "next": "When you are ready, press Next and I will show you the single idea that most of these tests share."
     },
     "start:1": {
-      "say": "Here is the idea to hold onto. Heat pulls the strands apart, and cooling lets each strand find its partner again. Nearly every test in this primer offers the patient's DNA a short known sequence and asks whether it finds a match. Then look at the five questions a test can answer.",
+      "say": "Here is the idea to hold onto. Heat pulls the strands apart, and cooling lets each strand find its partner again. Many of the tests in this primer, such as PCR, FISH and microarray, offer the patient's DNA a short known sequence and asks whether it finds a match. Then look at the five questions a test can answer.",
       "do": ["Read the card on the idea once, slowly.", "Read the five questions on the second card.", "Pick the one you expect to meet most often on service."],
       "ask": { "q": "Why is a short known sequence a useful tool for finding one gene among three billion bases?", "a": "It sticks only where the sequence is complementary, so it picks out one place and ignores the rest. That specificity is what PCR primers and FISH probes depend on." },
       "next": "Next, a quick look at how the session is laid out, so you always know where you are."
@@ -37,7 +37,7 @@
     },
     "s1:1": {
       "say": "This is the real BRAF sequence around codon 600, with the amino acid written under each codon. Change something and the DNA name and the protein name appear on their own. Predict first, then look. The prediction is where the learning happens.",
-      "do": ["Tap Missense. Read the c. and p. names and see which amino acid changed.", "Tap Silent, then Nonsense. Compare the amino acid row under each.", "Tap Frameshift, then In-frame deletion. Notice which codons downstream are disturbed.", "Tap Reference, then tap one base yourself, and tap it again to cycle through its alternatives."],
+      "do": ["Tap Missense. Read the c. and p. names and see which amino acid changed.", "Tap Silent, then Nonsense. Compare the amino acid row under each.", "Tap Frameshift and notice the dashed codons downstream, all misread. Then tap In-frame deletion and notice the codons after it are unchanged.", "Tap Reference, then tap one base yourself, and tap it again to cycle through its alternatives."],
       "ask": { "q": "Before you tap Nonsense: what do you expect to happen to the protein after the changed codon?", "a": "The changed codon becomes a stop signal, so translation halts and the protein is cut short, typically a loss of function. In the lab, the codons after the stop fade." },
       "next": "Next, the six families of alteration, and two ideas about where a variant lives and how it acts."
     },
@@ -61,7 +61,7 @@
     },
 
     "s2:0": {
-      "say": "This stop takes about 8 minutes, with one objective: choose the tube and fixative, avoid acid decalcification, and estimate tumor cellularity. Most molecular failures happen before the specimen ever reaches the molecular laboratory. So the pathologist's first job is protecting the tissue.",
+      "say": "This stop takes about 8 minutes, with one objective: choose the tube and fixative, avoid acid decalcification, and estimate tumor cellularity. Many molecular failures begin before the specimen ever reaches the molecular laboratory. So the pathologist's first job is protecting the tissue.",
       "do": ["Read the three cards: Tube, Fixative, Decalcification.", "Say aloud which tube suits PCR and which suits karyotype.", "Note which fixatives still allow testing and which do not."],
       "ask": { "q": "A vertebral biopsy of metastatic cancer is about to be decalcified. What should be decided before the cassette is closed?", "a": "Whether strong acid will be used. Hold back a piece that is not decalcified, ask for EDTA decalcification, or send the aspirate or clot section instead." },
       "next": "Next you will practise estimating how much of a slide is actually tumor."
@@ -123,7 +123,7 @@
       "next": "Next you will watch reads pile up over a variant and see the allele fraction move."
     },
     "s4:1": {
-      "say": "Each grey bar is one read laid against the reference. Count the reads that carry the variant and you have the variant allele fraction. Depth is how many reads cover the position. Reads are sampled at random, so a shallow run can miss a real variant.",
+      "say": "Each grey bar is one read laid against the reference. The share of reads that carry the variant is the variant allele fraction. At high depth the picture shows only a sample of reads, so use the Observed line. Depth is how many reads cover the position. Reads are sampled at random, so a shallow run can miss a real variant.",
       "do": ["Keep Somatic, in every tumor cell, and lower Tumor purity. Watch Expected VAF fall.", "Raise Sequencing depth, then tap Resample a few times.", "Switch to Germline and change the purity again. What happens to the VAF?", "Try Somatic, in a subclone at a low depth."],
       "ask": { "q": "If you switch the variant to Germline and drop the purity to 10%, will the VAF fall with it?", "a": "No. A germline heterozygous variant is in every cell, so it stays near 50% whatever the purity. In tumor-only sequencing, that number is the clue." },
       "next": "Now the take-aways and the checkpoint on allele fraction."
@@ -148,8 +148,8 @@
       "next": "Next you will put one lesion in front of every test and see which ones can see it."
     },
     "s5:1": {
-      "say": "Each bar shows the range of sizes a technology can detect, on a log ruler from one base to the whole genome. The blue line marks your lesion. Make your prediction first, then read the verdict beside each test: Yes, Depends or No.",
-      "do": ["Tap One base changed, then A balanced translocation, and watch the verdicts change.", "Tap A 3-megabase deletion and note which tests say Yes.", "Tap A silenced promoter and count how many tests say No."],
+      "say": "Each bar shows the range of sizes a technology can detect, on a log ruler from one base to the whole genome. The blue line marks the size of your lesion, where it has one. Make your prediction first, then read the verdict beside each test: Yes, Depends or No.",
+      "do": ["Tap One base changed, then A balanced translocation, and watch the verdicts change.", "Tap A 3-megabase deletion and note which tests say Yes.", "Tap A silenced promoter and count how many tests say No.", "Tap A repeat expansion and compare the Sanger and NGS verdicts."],
       "ask": { "q": "Which test suits a repeat expansion, and why not a standard NGS panel?", "a": "PCR with fragment sizing, sometimes with Southern blotting. Short sequencing reads cannot span a long run of repeats." },
       "next": "If time allows, a short exercise on reading FISH signals comes next."
     },
@@ -176,11 +176,11 @@
       "say": "This stop takes about 10 minutes, with one objective: tell germline from somatic, use the tier languages, and handle uncertainty. Finding a variant is the easy part. The skill is deciding what it means and stating what the test could not see. The report below has the same eight parts every time.",
       "do": ["Tap marker 1, then work through the markers in order up to 8.", "At marker 4, compare each VAF with the 40% tumor content.", "At marker 5, note how Tier I differs from Tier III."],
       "ask": { "q": "With 40% tumor, which of the two variants in the results table looks out of place, and why?", "a": "The second, at 48%. It is higher than this tumor could supply, so it may be germline. The first, at 22%, fits a heterozygous mutation in every tumor cell, which would sit near half of 40%." },
-      "next": "Next, the two tier languages, and why an uncertain variant must never drive a decision."
+      "next": "Next, the two tier languages, and why an uncertain variant should not drive a decision on its own."
     },
     "s6:1": {
-      "say": "Two languages for classifying variants: five tiers for inherited variants and four for tumor variants. The middle tier of each, the VUS and Tier III, means unknown, and unknown is not a diagnosis. And a negative result has edges that you must be able to name.",
-      "do": ["Read the five germline tiers, then the four tumor tiers.", "Match the middle tier of each list: VUS and Tier III.", "Read the VUS pitfall, then the note on why a negative has edges."],
+      "say": "Two languages for classifying variants: five tiers for inherited variants and four for tumor variants. The VUS, and its tumor-side equivalent Tier III, both mean unknown, and unknown is not a diagnosis. And a negative result has edges that you must be able to name.",
+      "do": ["Read the five germline tiers, then the four tumor tiers.", "Match the VUS to its tumor equivalent, Tier III.", "Read the VUS pitfall, then the note on why a negative has edges."],
       "ask": { "q": "A report says negative. Name the things that negative depends on.", "a": "The genes covered, the kinds of alteration the test can detect, and its limit of detection. A sample with too little tumor can also be falsely negative." },
       "next": "Now the take-aways and a checkpoint on a variant of uncertain significance."
     },
@@ -199,20 +199,20 @@
 
     "s7:0": {
       "say": "{name}, this stop takes about 10 minutes, with one objective: link nine core results to the action each one triggers. In oncology a result does one of three things. It names the disease, predicts its behavior, or picks the drug. Ask which job each row is doing.",
-      "do": ["Read down the Result column and say each result aloud.", "For each row decide: does it name, predict or pick?", "Stop at PML::RARA and read its What it changes cell twice."],
-      "ask": { "q": "Which result in the table both defines a disease and is used to monitor it?", "a": "BCR::ABL1. It defines chronic myeloid leukemia, selects a tyrosine-kinase inhibitor such as imatinib, and its transcript level monitors response." },
+      "do": ["Read down the Result column and say each result aloud.", "For each row decide which job it does: name the disease, predict behavior or pick a drug. Some rows do two.", "Stop at PML::RARA and read its What it changes cell twice."],
+      "ask": { "q": "Which row of the table says the result defines the disease and that its level monitors response?", "a": "BCR::ABL1. It defines chronic myeloid leukemia, selects a tyrosine-kinase inhibitor such as imatinib, and its transcript level monitors response." },
       "next": "Next, mismatch-repair staining, where the pattern of loss points to the gene."
     },
     "s7:1": {
       "say": "Mismatch-repair proteins work in pairs, MLH1 with PMS2 and MSH2 with MSH6, so the pattern of loss points to the gene. Brown nuclei have kept the protein and blue nuclei have lost it. The small dark lymphocytes always stain, which proves the stain worked.",
       "do": ["Tap MLH1 + PMS2 lost and read the pattern and the next step.", "Tap MSH2 + MSH6 lost and compare the next step.", "Tap PMS2 alone, then MSH6 alone.", "Tap the tiles yourself to make an odd combination, such as MLH1 alone."],
-      "ask": { "q": "If MLH1 and PMS2 are both lost in a colorectal cancer, what is the commonest explanation, and what is the next test?", "a": "Most are sporadic, from silencing of the MLH1 promoter by methylation. Test for MLH1 promoter methylation, or look for BRAF V600E; if neither is found, refer for germline testing." },
+      "ask": { "q": "If MLH1 and PMS2 are both lost in a colorectal cancer, what is the commonest explanation, and what is the next test?", "a": "Most are sporadic, from silencing of the MLH1 promoter by methylation. If BRAF V600E is present, it is almost certainly sporadic. If not, test MLH1 promoter methylation. If that is absent too, refer for germline testing." },
       "next": "Now the take-aways and a checkpoint on the one emergency in this stop."
     },
     "s7:2": {
-      "say": "Let us consolidate. The checkpoint involves a patient who is bleeding, so think about the order of events and not only the diagnosis. Read the take-aways first.",
+      "say": "Let us consolidate. The checkpoint involves a patient who is bleeding, so think about what has to happen first, and not only the diagnosis. Read the take-aways first.",
       "do": ["Read Carry this away, then recall each point without looking.", "Answer the checkpoint and read the explanation."],
-      "ask": { "q": "Explain the four take-aways back to me in your own words.", "a": "Ask whether a biomarker is doing diagnosis, prognosis or prediction. A fusion can define a disease, BCR::ABL1 for chronic myeloid leukemia and PML::RARA for acute promyelocytic leukemia, which is an emergency where you treat first and confirm fast. Mismatch-repair proteins work in pairs, MLH1 with PMS2 and MSH2 with MSH6, so the pattern of loss points to the gene." },
+      "ask": { "q": "Explain the four take-aways back to me in your own words.", "a": "Ask whether a biomarker is doing diagnosis, prognosis or prediction. A fusion can define a disease, BCR::ABL1 for chronic myeloid leukemia and PML::RARA for acute promyelocytic leukemia, which is an emergency: start all-trans retinoic acid on suspicion while PML::RARA is confirmed. Mismatch-repair proteins work in pairs, MLH1 with PMS2 and MSH2 with MSH6, so the pattern of loss points to the gene." },
       "next": "Next is an optional drawer on monitoring leukemia, clonality and the full atlas."
     },
     "s7:3": {
@@ -224,18 +224,18 @@
 
     "s8:0": {
       "say": "This last stop takes about 7 minutes, with one objective: recognise inherited-disease, drug-response and infection questions, and the rules of consent. The same tools answer three everyday questions. Read the three cards, then the notes beneath them.",
-      "do": ["Read Inherited disease and name the four reasons to test.", "Read Drug response and match each enzyme to its drug.", "Read Infection: detect, quantify, type, resist.", "Finish with the pitfall note and The human side."],
+      "do": ["Read Inherited disease and name the reasons to test: diagnostic, predictive, carrier, and prenatal or newborn.", "Read Drug response and match each enzyme to its drug.", "Read Infection: detect, quantify, type, resist.", "Finish with the pitfall note and The human side."],
       "ask": { "q": "A healthy relative asks to be tested for the Huntington disease gene. What kind of testing is that, and what comes first?", "a": "Predictive testing, which follows informed consent and counseling." },
       "next": "Now the take-aways and the last checkpoint."
     },
     "s8:1": {
-      "say": "Last consolidation. The checkpoint asks you to interpret a positive PCR in context. Before you choose, remember what a nucleic-acid test actually tells you, and what it does not.",
+      "say": "Last consolidation. The checkpoint asks you to interpret a positive PCR in context. Before you choose, think about who was tested and why.",
       "do": ["Read Carry this away, then recall each point without looking.", "Answer the checkpoint and read the explanation."],
       "ask": { "q": "Explain the four take-aways back to me in your own words.", "a": "Name the indication before you order: diagnostic, predictive, carrier, prenatal or newborn. Recognise the three pharmacogenes CYP2D6, CYP2C19 and CYP2C9, and the four jobs of molecular microbiology: detect, quantify, type and resist. Get consent before predictive testing, and remember that GINA covers health insurance and employment but not life, disability or long-term-care insurance." },
       "next": "Next is an optional drawer on repeat expansions and the reference tables."
     },
     "s8:2": {
-      "say": "Optional. This drawer lets you slide a repeat count and watch the category change, which is the best way to feel anticipation. A link to the reference tables sits at the bottom.",
+      "say": "Optional. This drawer lets you slide a repeat count and watch the category change. The note beneath explains anticipation. A link to the reference tables sits at the bottom.",
       "do": ["Choose FMR1 · CGG and drag Number of repeats from low to high.", "Switch Gene to HTT · CAG and find the reduced-penetrance zone.", "Read the anticipation note."],
       "ask": { "q": "Before you slide it: roughly how many CGG repeats make a full mutation in FMR1, and what happens to the gene?", "a": "More than 200. The expansion is methylated and the gene is silenced, so its protein is not made." },
       "next": "On to the wrap-up: two cases that put the whole session to work."
@@ -248,10 +248,10 @@
       "next": "Next, the ten things worth keeping and a few questions to carry onto service."
     },
     "wrap:1": {
-      "say": "Here are the ten things to keep and five questions to ask on service. You arrived knowing what cancer, infection and inheritance are. You leave able to ask the molecular laboratory the right question. That is a real change.",
+      "say": "Here are the ten things to keep and five questions to ask on service. You leave able to ask the molecular laboratory a precise question.",
       "do": ["Read the ten things to keep and pick the one you would have missed this morning.", "Skim the five questions worth asking on service.", "With ten spare minutes, try the question bank or open one case in the case lab."],
-      "ask": { "q": "Which single trick underlies nearly every test in this primer?", "a": "Complementary strands find each other. A primer or a probe finds its match in the patient's DNA." },
-      "next": "Well done. Everything under On your own is optional: case lab, question bank, atlas, reference tables and glossary, whenever you are curious."
+      "ask": { "q": "Which single trick underlies PCR, FISH and microarray?", "a": "Complementary strands find each other. A primer or a probe finds its match in the patient's DNA." },
+      "next": "Everything under On your own is optional: case lab, question bank, atlas, reference tables and glossary, whenever you are curious."
     }
   };
 })(window.MP);
