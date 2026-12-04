@@ -138,6 +138,10 @@ Each group gets its own repository; never edit a published one in place.
 
 The page is written as ordinary sections, and `js/pager.js` shows one module and one step at a time: **Learn, Try it, Explore, Check, Go deeper**. A rail of numbered steps sits at the top, a Back/Next bar at the bottom, and the left and right arrow keys also move. Every link and search result still opens the right module and step, and the Welcome step offers *Continue* where the learner left off (saved under its own key, `mpp.v1.louis.pos`). Printing shows everything. The other cohorts' copies are still one scrolling page.
 
+## Tutor (this copy only)
+
+Every step opens with a tutor card, written as if the teacher were sitting beside the learner: what this step is for, **What to do** (numbered actions on the real controls), **Think first** (a question with a model answer that stays hidden until asked for), and a **Next** line that bridges to the following step. *Read aloud* uses the browser's built-in speech; *Hide* / *Show tutor* is remembered (`mpp.v1.louis.tutor`). It is a script, not a live AI: the words live in `js/data/tutor.js` (one entry per `"<module>:<step>"`, with a `{name}` token), `js/tutor.js` draws them, and nothing is sent anywhere. To change what the tutor says, edit that data file only.
+
 ## A note on accuracy
 
 This is an educational synthesis for medical-student teaching. It is **not** a clinical protocol and contains **no fabricated citations**. Drug names are examples, not recommendations. A second independent check on 2026-12-04 found every answer key and every mutation, codon and fusion statement correct and tightened 20 pieces of wording (for example, *BCR::ABL1* also marks some B-lymphoblastic leukemia, and HER2 1+ and 2+/ISH-negative are "HER2-low"). For authoritative detail, consult the bodies named in [PLANNING.md](PLANNING.md) and your laboratory's own validated procedures before acting on a patient.

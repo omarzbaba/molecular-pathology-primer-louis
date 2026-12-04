@@ -156,6 +156,7 @@
     if (moved) MP.emit('section', id);
     paintSession();
     remember();
+    if (MP.tutor) MP.tutor.render(mod.section, id, index, mod.labels[index]);
 
     if (opts.target) opts.target.scrollIntoView({ block: 'start', behavior: 'instant' });
     else window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
