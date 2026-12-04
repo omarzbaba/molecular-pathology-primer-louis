@@ -44,7 +44,7 @@
     ],
     s7: [
       "<strong>Diagnosis, prognosis or prediction?</strong> Ask which job a biomarker is doing.",
-      "<strong>A fusion can define a disease:</strong> <i>BCR::ABL1</i> is chronic myeloid leukemia; <i>PML::RARA</i> is acute promyelocytic leukemia.",
+      "<strong>A fusion can define a disease:</strong> <i>BCR::ABL1</i> defines chronic myeloid leukemia (and marks a subset of B-lymphoblastic leukemia); <i>PML::RARA</i> is acute promyelocytic leukemia.",
       "<strong>Mismatch-repair proteins work in pairs</strong> — MLH1 with PMS2, MSH2 with MSH6 — so the pattern of loss points to the gene.",
       "<strong>Suspected acute promyelocytic leukemia is an emergency.</strong> Treat first, confirm fast."
     ],

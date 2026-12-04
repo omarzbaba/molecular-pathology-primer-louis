@@ -92,7 +92,7 @@
       stem: 'Which finding indicates that a variant is germline rather than somatic?',
       opts: ['It is present only in the tumor', 'It is also found in blood or saliva', 'Its allele fraction in the tumor is 4%', 'It first appeared after chemotherapy'],
       answer: 1,
-      explain: 'A germline variant is in every cell of the body, so it is found in normal tissue such as blood or saliva.',
+      explain: 'A germline variant is in every cell of the body, so it is found in normal tissue such as blood or saliva. (Blood cancers and clonal hematopoiesis are the exception: there, blood can carry somatic variants.)',
       wrong: 'A variant confined to the tumor, present at a low fraction, or appearing during treatment is acquired — somatic.',
       pearl: 'When tumor testing hints at a germline variant, confirm it on a non-tumor sample.' },
 
@@ -218,7 +218,7 @@
       answer: 1,
       explain: 'An equivocal protein result is settled by counting the gene: in situ hybridization shows whether <i>ERBB2</i> is amplified.',
       wrong: 'Neither a negative nor a positive call is justified at 2+; a karyotype cannot resolve a single gene.',
-      pearl: '0 and 1+ are negative, 3+ is positive, 2+ goes to in situ hybridization.' },
+      pearl: '0 and 1+ are negative, 3+ is positive, 2+ goes to in situ hybridization. (1+ and 2+ with negative in situ hybridization are now called “HER2-low”: negative for trastuzumab, but eligible for trastuzumab deruxtecan.)' },
 
     { id: 'q504', obj: 5, level: 'next',
       stem: 'What is a first-line genetic test for a child with unexplained developmental delay and congenital anomalies?',

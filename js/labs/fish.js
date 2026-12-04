@@ -17,7 +17,7 @@
       nText: 'Two red and two green, all separate.',
       aText: 'One red, one green and two fusions — one on each rearranged chromosome.' },
     { id: 'amp', label: 'Amplification', eg: 'ERBB2 (HER2)',
-      how: 'Red marks the gene; green marks the centromere of the same chromosome. A ratio of two or more reds per green, with an average of at least four reds per nucleus, means amplification.',
+      how: 'Red marks the gene; green marks the centromere of the same chromosome. A ratio of 2.0 or more reds per green, with at least four gene copies per nucleus, is the classic amplified pattern. Unusual combinations are settled with the immunostain.',
       normal: ['R', 'R', 'G', 'G'], abnormal: ['G', 'G'].concat(Array(16).fill('r')),
       nText: 'Two gene signals for two centromere signals.',
       aText: 'A crowd of red signals for two green: the gene is amplified.' },

@@ -84,7 +84,8 @@ Then open http://localhost:8124. (Opening `index.html` straight from disk also w
 ├── css/
 │   ├── base.css          design tokens (light and dark), shell, typography
 │   ├── components.css    cards, tables, quiz, cases, atlas, glossary, search
-│   └── labs.css          session structure and every interactive
+│   ├── labs.css          session structure and every interactive
+│   └── pager.css         step rail, Back/Next bar, plan cards
 ├── js/
 │   ├── core.js           helpers, per-learner progress store, lab frame and controls
 │   ├── widgets.js        agenda, objective map, tables, glossary, atlas, videos
@@ -133,9 +134,13 @@ Each group gets its own repository; never edit a published one in place.
 
 ---
 
+## Paged navigation (this copy only)
+
+The page is written as ordinary sections, and `js/pager.js` shows one module and one step at a time: **Learn, Try it, Explore, Check, Go deeper**. A rail of numbered steps sits at the top, a Back/Next bar at the bottom, and the left and right arrow keys also move. Every link and search result still opens the right module and step, and the Welcome step offers *Continue* where the learner left off (saved under its own key, `mpp.v1.louis.pos`). Printing shows everything. The other cohorts' copies are still one scrolling page.
+
 ## A note on accuracy
 
-This is an educational synthesis for medical-student teaching. It is **not** a clinical protocol and contains **no fabricated citations**. Drug names are examples, not recommendations. For authoritative detail, consult the bodies named in [PLANNING.md](PLANNING.md) and your laboratory's own validated procedures before acting on a patient.
+This is an educational synthesis for medical-student teaching. It is **not** a clinical protocol and contains **no fabricated citations**. Drug names are examples, not recommendations. A second independent check on 2026-12-04 found every answer key and every mutation, codon and fusion statement correct and tightened 20 pieces of wording (for example, *BCR::ABL1* also marks some B-lymphoblastic leukemia, and HER2 1+ and 2+/ISH-negative are "HER2-low"). For authoritative detail, consult the bodies named in [PLANNING.md](PLANNING.md) and your laboratory's own validated procedures before acting on a patient.
 
 ---
 

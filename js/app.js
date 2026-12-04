@@ -35,37 +35,21 @@
     }, 3000);
   }
 
-  /* ---------- scroll: progress line, active section, back-to-top ---------- */
-  let activeId = '';
+  /* ---------- scroll: back-to-top button (the pager owns section, crumb and progress line) ---------- */
   function initScroll() {
-    const sections = $$('main .section');
-    const navItems = $$('.nav-item');
-    const bar = $('#scrollBar');
-    const crumb = $('#crumb');
     const toTop = $('#toTop');
+    if (!toTop) return;
     let queued = false;
-
     function update() {
       queued = false;
-      const doc = document.documentElement;
-      const max = doc.scrollHeight - window.innerHeight;
-      if (bar) bar.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + '%';
-      if (toTop) toTop.hidden = window.scrollY < 600;
-      let current = sections[0];
-      sections.forEach((section) => { if (section.getBoundingClientRect().top <= 170) current = section; });
-      if (!current || current.id === activeId) return;
-      activeId = current.id;
-      navItems.forEach((item) => item.classList.toggle('is-active', item.dataset.nav === activeId));
-      if (crumb) crumb.textContent = current.dataset.title || '';
-      MP.emit('section', activeId);
+      toTop.hidden = window.scrollY < 600;
     }
     window.addEventListener('scroll', () => {
       if (queued) return;
       queued = true;
       window.requestAnimationFrame(update);
     }, { passive: true });
-    window.addEventListener('resize', update);
-    if (toTop) toTop.addEventListener('click', () => window.scrollTo({ top: 0 }));
+    toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'instant' }));
     update();
   }
 
@@ -120,6 +104,7 @@
 
   /** Go to a section. Setting an unchanged hash fires no event, so that case is handled directly. */
   function goTo(hash) {
+    if (MP.pager) { MP.pager.goTo(hash); return; }
     if (window.location.hash !== hash) {
       window.location.hash = hash;
       return;
@@ -327,13 +312,15 @@
     const steps = [
       ['content', MP.renderContent], ['practice', MP.renderPractice], ['labs', MP.mountLabs],
       ['theme', initTheme], ['drawer', initDrawer], ['timer', initTimer], ['palette', initPalette],
-      ['helix', initHelixReadout], ['scroll', initScroll], ['reveal', initReveal]
+      ['helix', initHelixReadout], ['pager', MP.initPager], ['scroll', initScroll], ['reveal', initReveal]
     ];
     steps.forEach(([name, run]) => {
       try { run(); } catch (err) { console.error('Start-up step "' + name + '" failed', err); }
     });
-    window.addEventListener('hashchange', openForHash);
-    openForHash();
+    if (!MP.pager) { // without the pager the page is one long scroll and still needs its own deep-link handling
+      window.addEventListener('hashchange', openForHash);
+      openForHash();
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);

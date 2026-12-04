@@ -11,7 +11,8 @@
         { c: ['Gene', 'Official symbol, in italics. The protein and the everyday name are not.', '<i>ERBB2</i> encodes HER2'] },
         { c: ['DNA change', '<code>c.</code> + position in the coding sequence + the change', '<code>c.1799T&gt;A</code>'] },
         { c: ['Protein change', '<code>p.</code> + original amino acid, position, new amino acid', '<code>p.Val600Glu</code> (V600E)'] },
-        { c: ['Deletion, duplication', '<code>del</code>, <code>dup</code>, <code>ins</code>; <code>fs</code> for a frameshift; <code>Ter</code> or <code>*</code> for a stop', '<code>p.Phe508del</code>'] },
+        { c: ['Deletion, duplication', '<code>del</code>, <code>dup</code>, <code>ins</code>; <code>fs</code> for a frameshift (short for, say, <code>p.(Val600GlyfsTer?)</code>); <code>Ter</code> or <code>*</code> for a stop', '<code>p.Phe508del</code>'] },
+        { c: ['Parentheses', '<code>p.(…)</code> means the protein change is predicted from the DNA, not measured on the protein', '<code>p.(Val600Glu)</code>'] },
         { c: ['Fusion', 'Two gene symbols joined by a double colon, 5′ partner first', '<i>BCR::ABL1</i>'] }
       ]
     },
@@ -62,7 +63,7 @@
       rows: [
         { c: ['<code>46,XX</code>', 'Normal female: 46 chromosomes, two X'] },
         { c: ['<code>47,XY,+21</code>', 'Male with an extra chromosome 21 (Down syndrome)'] },
-        { c: ['<code>t(9;22)(q34;q11.2)</code>', 'Translocation between the long arms of 9 and 22: the Philadelphia chromosome'] },
+        { c: ['<code>t(9;22)(q34;q11.2)</code>', 'Translocation between the long arms of 9 and 22; it creates the Philadelphia chromosome (the derivative 22)'] },
         { c: ['<code>del(5q)</code>', 'Deletion of part of the long arm of chromosome 5'] },
         { c: ['<code>inv(16)</code>', 'Inversion within chromosome 16'] }
       ]

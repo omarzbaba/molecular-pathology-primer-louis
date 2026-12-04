@@ -66,7 +66,7 @@
       blurb: 'A 3-year-old boy has speech delay and hyperactivity. A maternal uncle has intellectual disability.',
       steps: [
         { ask: 'Which genetic tests come first?',
-          answer: 'A <strong>chromosomal microarray</strong> and <strong>fragile X testing</strong> — the two first-line tests for unexplained developmental delay. They look for different things: copy-number change and a repeat expansion.' },
+          answer: 'A <strong>chromosomal microarray</strong> and <strong>fragile X testing</strong> — the two classic first-line tests for unexplained developmental delay (exome or genome sequencing is increasingly first-tier too). They look for different things: copy-number change and a repeat expansion.' },
         { ask: 'The <i>FMR1</i> result: more than 200 CGG repeats, methylated. Why would an exome have missed it?',
           answer: 'That is a <strong>full mutation</strong>: the expanded repeat is methylated and the gene is silenced. Short-read sequencing cannot size long repeats, so the test is PCR with fragment analysis, sometimes with Southern blotting.' },
         { ask: 'What does this mean for his mother?',

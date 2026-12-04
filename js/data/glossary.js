@@ -47,7 +47,7 @@
     { term: 'Primer', def: 'A short synthetic strand that marks where copying starts. Two primers define the PCR target.', core: true },
     { term: 'Probe', def: 'A labelled piece of nucleic acid that reports its matching sequence by binding to it.', core: true },
     { term: 'Reverse transcription', def: 'Copying RNA into complementary DNA so that it can be amplified.', core: true },
-    { term: 'Sanger sequencing', def: 'The classic method that reads one DNA fragment at a time, base by base.', core: true },
+    { term: 'Sanger sequencing', def: 'The classic method that reads one chosen stretch of DNA, base by base, as a single averaged signal.', core: true },
     { term: 'Somatic variant', def: 'A variant acquired in one tissue during life; not inherited.', core: true },
     { term: 'Tumor cellularity', def: 'The percentage of nuclei in a sample that belong to tumor cells.', core: true },
     { term: 'Tumor mutational burden', abbr: 'TMB', def: 'The number of mutations per million bases sequenced; a high value can predict response to immunotherapy.' },

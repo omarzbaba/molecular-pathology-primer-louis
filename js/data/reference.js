@@ -8,7 +8,7 @@
     { id: 'heme', title: 'Blood cancers', sub: 'The molecular findings behind stop 7',
       cols: ['Disease', 'Finding', 'Why it matters'],
       rows: [
-        { c: ['Chronic myeloid leukemia', '<i>BCR::ABL1</i>, t(9;22)', 'Defines the disease; tyrosine-kinase inhibitor; monitored on the International Scale'], lvl: 'core' },
+        { c: ['Chronic myeloid leukemia (also a subset of B-lymphoblastic leukemia)', '<i>BCR::ABL1</i>, t(9;22)', 'Defines the disease; tyrosine-kinase inhibitor; monitored on the International Scale'], lvl: 'core' },
         { c: ['Polycythemia vera', '<i>JAK2</i> V617F in about 95%; exon 12 in most of the rest', 'Confirms a clonal myeloproliferative neoplasm'], lvl: 'core' },
         { c: ['Essential thrombocythemia, primary myelofibrosis', '<i>JAK2</i> V617F, <i>CALR</i>, or <i>MPL</i>', 'One of the three is found in most cases; a few are “triple-negative”'], lvl: 'core' },
         { c: ['Acute promyelocytic leukemia', '<i>PML::RARA</i>, t(15;17)', 'An emergency; all-trans retinoic acid with arsenic trioxide'], lvl: 'next' },
@@ -33,8 +33,8 @@
         { c: ['Sickle cell disease', '<i>HBB</i>, glutamate to valine (HbS)', 'Autosomal recessive', 'One base, one amino acid — the classic point mutation'], lvl: 'core' },
         { c: ['Thalassemias', 'Deletions of the alpha-globin genes; point mutations in <i>HBB</i>', 'Autosomal recessive', 'Different mechanisms need different tests'], lvl: 'core' },
         { c: ['Hereditary hemochromatosis', '<i>HFE</i> C282Y, homozygous', 'Autosomal recessive', 'Common genotype, low penetrance'], lvl: 'core' },
-        { c: ['Factor V Leiden', '<i>F5</i> R506Q', 'Autosomal dominant risk factor', 'Resistance to activated protein C; the commonest inherited thrombophilia in people of European ancestry'], lvl: 'core' },
-        { c: ['Prothrombin G20210A', '<i>F2</i>, a change outside the coding region', 'Autosomal dominant risk factor', 'Raises prothrombin levels'], lvl: 'core' },
+        { c: ['Factor V Leiden', '<i>F5</i> c.1601G&gt;A, p.Arg534Gln (legacy name R506Q)', 'Autosomal dominant risk factor', 'Resistance to activated protein C; the commonest inherited thrombophilia in people of European ancestry'], lvl: 'core' },
+        { c: ['Prothrombin G20210A', '<i>F2</i> c.*97G&gt;A, a change in the 3′ untranslated region', 'Autosomal dominant risk factor', 'Raises prothrombin levels'], lvl: 'core' },
         { c: ['Hemophilia A', '<i>F8</i>; an inversion in about half of severe cases', 'X-linked recessive', 'The inversion is missed by ordinary sequencing'], lvl: 'core' },
         { c: ['Fragile X syndrome', '<i>FMR1</i> CGG repeats over 200, methylated', 'X-linked', 'The commonest inherited cause of intellectual disability'], lvl: 'core' },
         { c: ['Huntington disease', '<i>HTT</i> CAG repeats, 36 or more (fully penetrant from 40)', 'Autosomal dominant', 'Anticipation, especially through fathers; predictive testing needs counseling'], lvl: 'core' },
@@ -66,7 +66,7 @@
     { id: 'pgx', title: 'Pharmacogenes', sub: 'Inherited differences in drug handling',
       cols: ['Gene', 'Drug', 'What happens'],
       rows: [
-        { c: ['<i>CYP2D6</i>', 'Codeine, tramadol; tamoxifen', 'Poor metabolizers get little effect from these pro-drugs; ultra-rapid metabolizers risk opioid toxicity'], lvl: 'core' },
+        { c: ['<i>CYP2D6</i>', 'Codeine, tramadol; tamoxifen (clinical use debated)', 'Poor metabolizers get little effect from these pro-drugs; ultra-rapid metabolizers risk opioid toxicity'], lvl: 'core' },
         { c: ['<i>CYP2C19</i>', 'Clopidogrel', 'Poor metabolizers form too little active drug'], lvl: 'core' },
         { c: ['<i>CYP2C9</i> with <i>VKORC1</i>', 'Warfarin', 'Variants call for a lower dose'], lvl: 'core' },
         { c: ['<i>TPMT</i>, <i>NUDT15</i>', 'Azathioprine, mercaptopurine', 'Severe bone-marrow suppression at standard doses'], lvl: 'preview' },

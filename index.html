@@ -17,9 +17,10 @@
 <meta name="copyright" content="Copyright (c) 2026 Omar Z. Baba, MD. All rights reserved.">
 <title>Molecular Pathology · A Primer</title>
 <script>(function(){try{var t=localStorage.getItem('mpp.theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
-<link rel="stylesheet" href="css/base.css?v=2026.11.17">
-<link rel="stylesheet" href="css/components.css?v=2026.11.17">
-<link rel="stylesheet" href="css/labs.css?v=2026.11.17">
+<link rel="stylesheet" href="css/base.css?v=2026.12.04">
+<link rel="stylesheet" href="css/components.css?v=2026.12.04">
+<link rel="stylesheet" href="css/labs.css?v=2026.12.04">
+<link rel="stylesheet" href="css/pager.css?v=2026.12.04">
 <!-- three.js draws the 3D helix only. The version is pinned and each file is checked against its hash before it runs. -->
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js"},"integrity":{"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js":"sha384-m8JoFX52V6NGv2usipnlLJKnJfL7IE8dbniPDDCSGSQv3Hm4n6PjfV6syVwfuoRc","https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.core.js":"sha384-mdKeCwPEcbDvzaxwhm+MVuLoMou+E7jQqrs4tmu/n8HBYPGI1kZt0MkJxlMR4zFM"}}</script>
 </head>
@@ -89,6 +90,7 @@
 
       <!-- ================= START ================= -->
       <section class="section" id="start" data-title="Start here" data-min="5">
+        <div class="pg-step" data-label="Welcome">
         <div class="hero">
           <div class="reveal">
             <span class="kicker">Pathology rotation · Molecular primer</span>
@@ -101,7 +103,7 @@
             <dl class="hero-facts">
               <div><dt>Stops</dt><dd>8</dd></div>
               <div><dt>Minutes</dt><dd>≈ 90</dd></div>
-              <div><dt>Hands-on labs</dt><dd>10</dd></div>
+              <div><dt>Hands-on labs</dt><dd>11</dd></div>
               <div><dt>Objectives</dt><dd>8</dd></div>
             </dl>
             <p class="byline">Created by <strong>Omar Z. Baba, MD</strong></p>
@@ -125,9 +127,10 @@
             </div>
           </div>
         </div>
+        </div>
 
-        <div class="start-grid mt-lg" id="plan">
-          <div class="stack">
+        <div class="pg-step" data-label="The idea">
+          <div class="grid-2">
             <div class="card reveal">
               <span class="card-eyebrow">The one idea</span>
               <h3>Complementary strands find each other.</h3>
@@ -143,18 +146,34 @@
                 <li><strong>Who else is at risk?</strong> Inherited variants and the family.</li>
               </ul>
             </div>
-            <div class="card reveal">
-              <h4>How to use this page</h4>
-              <p>Work down the eight stops together. Each has one idea, one thing to try, a short list to carry away, and one question. The dashed <strong>Go deeper</strong> drawers and everything under <strong>On your own</strong> are optional — for later, if you are curious.</p>
-              <p style="margin-top:12px"><span class="lvl">Core</span> every student should own · <span class="lvl lvl--next">Next level</span> seen on service · <span class="lvl lvl--preview">Preview</span> fellow territory</p>
-            </div>
           </div>
-          <div class="agenda reveal" id="agenda" aria-label="Session plan"></div>
         </div>
 
+        <div class="pg-step" data-label="Your plan" id="plan">
+          <div class="stack">
+            <div class="card reveal">
+              <h4>How to use this page</h4>
+              <p>Take it one small step at a time. Each stop is a short module: <strong>Learn</strong>, then <strong>Try it</strong>, then <strong>Check</strong>. Use <strong>Next</strong> and <strong>Back</strong> at the bottom, the numbered steps at the top, or the arrow keys. <strong>Go deeper</strong> and everything under <strong>On your own</strong> are optional — for later, if you are curious.</p>
+              <p style="margin-top:12px"><span class="lvl">Core</span> every student should own · <span class="lvl lvl--next">Next level</span> seen on service · <span class="lvl lvl--preview">Preview</span> fellow territory</p>
+            </div>
+            <h3 class="sub reveal">Your plan, stop by stop</h3>
+            <div class="agenda reveal" id="agenda" aria-label="Session plan"></div>
+          <h3 class="sub reveal">On your own <span class="lvl lvl--preview">Optional</span></h3>
+          <div class="agenda agenda--own reveal" aria-label="Optional material">
+            <a href="#cases"><span class="n">A</span><span class="t">Case lab<small>Work a patient from specimen to report</small></span><span class="m">optional</span></a>
+            <a href="#bank"><span class="n">B</span><span class="t">Question bank<small>Every practice question, by stop</small></span><span class="m">optional</span></a>
+            <a href="#atlas"><span class="n">C</span><span class="t">Biomarker atlas<small>Markers by cancer site, with level flags</small></span><span class="m">optional</span></a>
+            <a href="#reference"><span class="n">D</span><span class="t">Reference tables<small>Quick tables for the bench and the ward</small></span><span class="m">optional</span></a>
+            <a href="#glossary"><span class="n">E</span><span class="t">Glossary<small>Plain-language definitions</small></span><span class="m">optional</span></a>
+          </div>
+          </div>
+        </div>
+
+        <div class="pg-step" data-label="Objectives">
         <h3 class="sub reveal">Eight objectives</h3>
         <p class="sub-lead reveal">Mapped from the American Board of Pathology’s molecular content specifications. Each ring fills as you answer that objective’s questions.</p>
         <div class="obj-grid reveal" id="objGrid"></div>
+        </div>
       </section>
 
       <!-- ================= STOP 1 ================= -->
@@ -242,7 +261,7 @@
           <div class="card">
             <span class="card-eyebrow">Fixative</span>
             <h4>Neutral buffered formalin, 6 to 72 hours.</h4>
-            <p>Formalin crosslinks and fragments nucleic acid — still usable, and the standard. Heavy-metal and strongly acidic fixatives (B5, Zenker, Bouin) leave DNA that cannot be tested.</p>
+            <p>Formalin crosslinks and fragments nucleic acid — still usable, and the standard. Heavy-metal and strongly acidic fixatives (B5, Zenker, Bouin) leave DNA that is usually too damaged to test.</p>
           </div>
           <div class="card">
             <span class="card-eyebrow">Decalcification</span>
@@ -496,7 +515,7 @@
               <tr><td><i>BRAF</i> V600E</td><td>Melanoma, thyroid, colon</td><td>A BRAF inhibitor in combination: with a MEK inhibitor in melanoma and thyroid cancer, with an anti-EGFR antibody in colorectal cancer. In a colorectal cancer that has lost MLH1, it points to a sporadic tumor rather than Lynch syndrome.</td></tr>
               <tr><td>Mismatch-repair loss (MSI-high)</td><td>Colon, endometrium, any site</td><td>Screens for Lynch syndrome and predicts response to immune checkpoint inhibitors.</td></tr>
               <tr><td>High-risk HPV</td><td>Cervix, oropharynx</td><td>Drives cervical screening; HPV-associated oropharyngeal carcinoma has a better outlook.</td></tr>
-              <tr><td><i>BCR::ABL1</i></td><td>Chronic myeloid leukemia</td><td>Defines the disease, selects a tyrosine-kinase inhibitor such as imatinib, and its transcript level monitors response.</td></tr>
+              <tr><td><i>BCR::ABL1</i></td><td>Chronic myeloid leukemia (also a subset of B-lymphoblastic leukemia)</td><td>Defines the disease, selects a tyrosine-kinase inhibitor such as imatinib, and its transcript level monitors response.</td></tr>
               <tr><td><i>PML::RARA</i></td><td>Acute promyelocytic leukemia</td><td>A medical emergency. Start all-trans retinoic acid on suspicion; confirm quickly by FISH or RT-PCR.</td></tr>
               <tr><td><i>JAK2</i> V617F</td><td>Polycythemia vera and related neoplasms</td><td>Confirms a clonal myeloproliferative neoplasm. If negative: <i>JAK2</i> exon 12 when polycythemia vera is suspected; <i>CALR</i> and <i>MPL</i> when essential thrombocythemia or myelofibrosis is suspected.</td></tr>
             </tbody>
@@ -727,28 +746,29 @@
   <div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>esc</kbd> close</span></div>
 </dialog>
 
-<script defer src="js/core.js?v=2026.11.17"></script>
-<script defer src="js/data/session.js?v=2026.11.17"></script>
-<script defer src="js/data/questions.js?v=2026.11.17"></script>
-<script defer src="js/data/cases.js?v=2026.11.17"></script>
-<script defer src="js/data/glossary.js?v=2026.11.17"></script>
-<script defer src="js/data/atlas.js?v=2026.11.17"></script>
-<script defer src="js/data/reference.js?v=2026.11.17"></script>
-<script defer src="js/data/tables.js?v=2026.11.17"></script>
-<script defer src="js/data/takeaways.js?v=2026.11.17"></script>
-<script defer src="js/widgets.js?v=2026.11.17"></script>
-<script defer src="js/practice.js?v=2026.11.17"></script>
-<script defer src="js/labs/mutation.js?v=2026.11.17"></script>
-<script defer src="js/labs/cellularity.js?v=2026.11.17"></script>
-<script defer src="js/labs/pcr.js?v=2026.11.17"></script>
-<script defer src="js/labs/qpcr.js?v=2026.11.17"></script>
-<script defer src="js/labs/pileup.js?v=2026.11.17"></script>
-<script defer src="js/labs/whichtest.js?v=2026.11.17"></script>
-<script defer src="js/labs/fish.js?v=2026.11.17"></script>
-<script defer src="js/labs/report.js?v=2026.11.17"></script>
-<script defer src="js/labs/mmr.js?v=2026.11.17"></script>
-<script defer src="js/labs/extras.js?v=2026.11.17"></script>
-<script defer src="js/app.js?v=2026.11.17"></script>
-<script type="module" src="js/labs/helix3d.js?v=2026.11.17"></script>
+<script defer src="js/core.js?v=2026.12.04"></script>
+<script defer src="js/data/session.js?v=2026.12.04"></script>
+<script defer src="js/data/questions.js?v=2026.12.04"></script>
+<script defer src="js/data/cases.js?v=2026.12.04"></script>
+<script defer src="js/data/glossary.js?v=2026.12.04"></script>
+<script defer src="js/data/atlas.js?v=2026.12.04"></script>
+<script defer src="js/data/reference.js?v=2026.12.04"></script>
+<script defer src="js/data/tables.js?v=2026.12.04"></script>
+<script defer src="js/data/takeaways.js?v=2026.12.04"></script>
+<script defer src="js/widgets.js?v=2026.12.04"></script>
+<script defer src="js/practice.js?v=2026.12.04"></script>
+<script defer src="js/labs/mutation.js?v=2026.12.04"></script>
+<script defer src="js/labs/cellularity.js?v=2026.12.04"></script>
+<script defer src="js/labs/pcr.js?v=2026.12.04"></script>
+<script defer src="js/labs/qpcr.js?v=2026.12.04"></script>
+<script defer src="js/labs/pileup.js?v=2026.12.04"></script>
+<script defer src="js/labs/whichtest.js?v=2026.12.04"></script>
+<script defer src="js/labs/fish.js?v=2026.12.04"></script>
+<script defer src="js/labs/report.js?v=2026.12.04"></script>
+<script defer src="js/labs/mmr.js?v=2026.12.04"></script>
+<script defer src="js/labs/extras.js?v=2026.12.04"></script>
+<script defer src="js/pager.js?v=2026.12.04"></script>
+<script defer src="js/app.js?v=2026.12.04"></script>
+<script type="module" src="js/labs/helix3d.js?v=2026.12.04"></script>
 </body>
 </html>
